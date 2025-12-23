@@ -2,34 +2,34 @@
 * [**Title Page**](TitlePage)
 * [**Table of Contents**](toccc)
 * [**What is Peregrine?**](WhatisPeregrine?)
-* [Intended use cases](Intended Use Cases)
+* [Intended use cases](IntendedUseCases)
 
 ---
 
 ### 🏗️ Foundation
-* [Infrastructure as code](github.com)
-* [APIs](github.com)
-* [Communicating with infrastructure](github.com)
+* [Infrastructure as code](Infrastructureascode)
+* [APIs](APIs)
+* [Communicating with infrastructure](Communicatingwithinfrastructure)
 
 ---
 
 ### 🏢 Ecosystem
-* [Networking vendors](github.com)
-* [Workspace vendors](github.com)
+* [Networking vendors](Networkingvendors)
+* [Workspace vendors](Workspacevendors)
 
 ---
 
 ### 💻 Development & Ops
-* [Application development](github.com)
-* [Zero touch provisioning](github.com)
+* [Application development](Applicationdevelopment)
+* [Zero touch provisioning](Zerotouchprovisioning)
 
 ---
 
 ### 🛡️ Security
-* [Pentesting](github.com)
+* [Pentesting](Pentesting)
 
 ---
 
 ### 💬 Community
-* [Discord Server](discord.gg)
-* [Support / Issues](github.com)
+* [Discord Server](DiscordServer)
+* [Support / Issues](Support/Issues)
