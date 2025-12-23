@@ -1,7 +1,7 @@
 ### 🦅 Project Overview
 * [**Title Page**](TitlePage)
 * [**Table of Contents**](toccc)
-* [**What is Peregrine?**](What is Peregrine?)
+* [**What is Peregrine?**](WhatisPeregrine?)
 * [Intended use cases](Intended Use Cases)
 
 ---
