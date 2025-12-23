@@ -1,8 +1,8 @@
 ### 🦅 Project Overview
-* [**Title Page**](github.com)
-* [**Table of Contents**](github.com)
-* [**What is Peregrine?**](github.com)
-* [Intended use cases](toccc)
+* [**Title Page**](Title Page)
+* [**Table of Contents**](toccc)
+* [**What is Peregrine?**](What is Peregrine?)
+* [Intended use cases](Intended Use Cases)
 
 ---
 
