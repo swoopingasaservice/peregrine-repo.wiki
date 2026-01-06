@@ -4,58 +4,58 @@
 
 3. Infrastructure as code
 
-  3a. Why?
+3a. Why?
 
-  3b. Cloudinit, Libvirt, XML, YAML
+3b. Cloudinit, Libvirt, XML, YAML
 
-  3c. Playbooks
+3c. Playbooks
 
 4. APIs
 
-  4a. How they are used with Peregrine
+4a. How they are used with Peregrine
 
 5. Communicating with infrastructure
 
-  5a. Tailscale and Headscale implementation
+5a. Tailscale and Headscale implementation
 
 6. Networking vendors
 
-  6a. Use requirements
+6a. Use requirements
 
-  6b. Common networking terms
+6b. Common networking terms
 
 7. Workspace vendors
 
-  7a. Use requirements
+7a. Use requirements
 
-  7b. Common terms
+7b. Common terms
 
 8. Application development
 
-  8a. Use cases
+8a. Use cases
 
 9. Zero touch provisioning
 
-  9a. What is it?
+9a. What is it?
 
-  9b. How to use it - networking vs workstations
+9b. How to use it - networking vs workstations
 
 10. Pentesting
 
-  10a. Use cases
+10a. Use cases
 
-  10b. Tools
+10b. Tools
 
-  10ba. Metasploit
+10ba. Metasploit
 
-  10bb. Wireshark
+10bb. Wireshark
 
-  10bc. OWASP ZAP
+10bc. OWASP ZAP
 
-  10bd. Traditional vulnerability scanning
+10bd. Traditional vulnerability scanning
 
 11. Access
 
-  11a. Docker
+_11a. Docker_
 
-  11b. Public access
+_11b. Public access_
