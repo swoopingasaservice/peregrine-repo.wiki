@@ -1,60 +1,60 @@
-1. What is Peregrine?
+**1. What is Peregrine?**
 
-2. Intended use cases
+**2. Intended use cases**
 
-3. Infrastructure as code
+**3. Infrastructure as code**
 
-3a. Why?
+_3a. Why?_
 
-3b. Cloudinit, Libvirt, XML, YAML
+_3b. Cloudinit, Libvirt, XML, YAML_
 
-3c. Playbooks
+_3c. Playbooks_
 
-4. APIs
+**4. APIs**
 
-4a. How they are used with Peregrine
+_4a. How they are used with Peregrine_
 
-5. Communicating with infrastructure
+**5. Communicating with infrastructure**
 
-5a. Tailscale and Headscale implementation
+_5a. Tailscale and Headscale implementation_
 
-6. Networking vendors
+**6. Networking vendors**
 
-6a. Use requirements
+_6a. Use requirements_
 
-6b. Common networking terms
+_6b. Common networking terms_
 
-7. Workspace vendors
+**7. Workspace vendors**
 
-7a. Use requirements
+_7a. Use requirements_
 
-7b. Common terms
+_7b. Common terms_
 
-8. Application development
+**8. Application development**
 
-8a. Use cases
+_8a. Use cases_
 
-9. Zero touch provisioning
+**9. Zero touch provisioning**
 
-9a. What is it?
+_9a. What is it?_
 
-9b. How to use it - networking vs workstations
+_9b. How to use it - networking vs workstations_
 
-10. Pentesting
+**10. Pentesting**
 
-10a. Use cases
+_10a. Use cases_
 
-10b. Tools
+_10b. Tools_
 
-10ba. Metasploit
+_10ba. Metasploit_
 
-10bb. Wireshark
+_10bb. Wireshark_
 
-10bc. OWASP ZAP
+_10bc. OWASP ZAP_
 
-10bd. Traditional vulnerability scanning
+_10bd. Traditional vulnerability scanning_
 
-11. Access
+**11. Access**
 
 _11a. Docker_
 
