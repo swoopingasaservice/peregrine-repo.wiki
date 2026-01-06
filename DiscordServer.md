@@ -1,0 +1,1 @@
+It is currently a requirement to be a member of our Discord server for access to Peregrine. https://discord.gg/Zm3WMbrNH2
