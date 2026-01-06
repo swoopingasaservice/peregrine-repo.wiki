@@ -1,0 +1,1 @@
+Please use the community Discord server for support: https://discord.gg/Zm3WMbrNH2
